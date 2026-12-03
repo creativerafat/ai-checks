@@ -1,0 +1,110 @@
+/**
+ * Section: hypercut
+ * Source Frame: hypercut
+ * DesignKoro Project ID: file-1793011578296
+ * Generated Date: 2026-12-03T13:12:26.083Z
+ * How to use: Import styles/tokens.css before styles/section.css if you want standalone CSS custom properties.
+ */
+
+:root {
+  /* ---------- Colors ---------- */
+  --brand-name: REDUNOM;
+  --brand-tagline: The Complete Guide;
+  --primary: #0066FF;
+  --secondary: #0F172A;
+  --accent: #4F46E5;
+  --text: #0F172A;
+  --muted: #475569;
+  --background: #FFFFFF;
+  --surface: #F8FAFC;
+  --border: #E2E8F0;
+  --success: #16A34A;
+  --warning: #D97706;
+  --error: #DC2626;
+  --transparent: #FFFFFF00;
+  --sm: 0 2px 6px 0 rgba(15, 23, 42, 0.06);
+  --md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  --lg: 0 20px 40px -10px rgba(15, 23, 42, 0.14);
+  --soft-surface-radial: radial-gradient(at center center, #FFFFFF 0%, #F8FAFC 100%);
+
+  /* ---------- Typography ---------- */
+  --font-name: Plus Jakarta Sans;
+  --secondary-body-font: Inter;
+  --body-l: Plus Jakarta Sans · 18px / 400 / 1.6em;
+  --body-m: Plus Jakarta Sans · 16px / 400 / 1.55em;
+  --body-s: Plus Jakarta Sans · 14px / 400 / 1.5em;
+  --body-l-18px: 18px;
+  --body-m-16px: 16px;
+  --body-s-14px: 14px;
+  --font-sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-2: 'JetBrains Mono', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-3: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+
+  /* ---------- Spacing ---------- */
+  --display: Plus Jakarta Sans · 60px / 800 / 1.08em;
+  --h1: Plus Jakarta Sans · 48px / 800 / 1.12em;
+  --h2: Plus Jakarta Sans · 36px / 700 / 1.18em;
+  --h3: Plus Jakarta Sans · 28px / 700 / 1.25em;
+  --h4: Plus Jakarta Sans · 22px / 600 / 1.3em;
+  --caption: Plus Jakarta Sans · 12px / 500 / 1.4em;
+  --button: Plus Jakarta Sans · 15px / 600 / 1.2em;
+  --display-60px: 60px;
+  --h1-xl-54px: 54px;
+  --h1-48px: 48px;
+  --h2-36px: 36px;
+  --h3-28px: 28px;
+  --h4-22px: 22px;
+  --h5-20px: 20px;
+  --button-15px: 15px;
+  --caption-12px: 12px;
+  --space-0: 0px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+  --boxed-standard-1280px: 1280px;
+  --boxed-compact-1140px: 1140px;
+  --boxed-wide-1440px: 1440px;
+  --hug-content-auto: 0px;
+  --section-sm-360px: 360px;
+  --section-md-520px: 520px;
+  --hero-lg-680px: 680px;
+  --screen-100vh: 100px;
+  --pill: 999px;
+  --border-0: 0px;
+  --border-1: 1px;
+  --border-2: 2px;
+  --border-4: 4px;
+  --border-8: 8px;
+  --none: none;
+  --slate-midnight: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+  --multi-stop-aurora-3-stops: linear-gradient(90deg, #0066FF 0%, #4F46E5 50%, #16A34A 100%);
+  --space-10: 10px;
+  --space-18: 18px;
+  --space-20: 20px;
+
+  /* ---------- Radii ---------- */
+  --radius-0: 0px;
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-24: 24px;
+  --radius-1: 999px;
+  --radius-2: 18px;
+  --radius-3: 12px;
+
+  /* ---------- Shadows ---------- */
+  --primary-glow: linear-gradient(135deg, #0066FF 0%, #4F46E5 100%);
+}

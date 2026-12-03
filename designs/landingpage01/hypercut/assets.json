@@ -1,0 +1,157 @@
+{
+  "version": "1.0.0",
+  "meta": {
+    "sectionName": "hypercut",
+    "sourceFrameName": "hypercut",
+    "projectId": "file-1793011578296",
+    "generatedAt": "2026-12-03T13:12:26.083Z",
+    "assetFolder": "assets/",
+    "totalAssets": 12
+  },
+  "assets": [
+    {
+      "name": "img (Hero / Experimental Pr)",
+      "layerId": "ai_wf_node_1796303468138_13621_14",
+      "kind": "image",
+      "originalSize": {
+        "width": 540,
+        "height": 420,
+        "estimatedBytes": 102060
+      },
+      "sourceUrl": "https://images.pexels.com/photos/39857886/pexels-photo-39857886.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-hero-experimental-pr.png"
+    },
+    {
+      "name": "img (Hero / Experimental Se)",
+      "layerId": "ai_wf_node_1796303468138_13621_15",
+      "kind": "image",
+      "originalSize": {
+        "width": 360,
+        "height": 270,
+        "estimatedBytes": 43740
+      },
+      "sourceUrl": "https://images.pexels.com/photos/29043650/pexels-photo-29043650.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-hero-experimental-se.png"
+    },
+    {
+      "name": "img (Experimental Collage /)",
+      "layerId": "ai_wf_node_1796303468138_13621_18",
+      "kind": "image",
+      "originalSize": {
+        "width": 360,
+        "height": 170,
+        "estimatedBytes": 27540
+      },
+      "sourceUrl": "https://images.pexels.com/photos/13684402/pexels-photo-13684402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-experimental-collage.png"
+    },
+    {
+      "name": "img (Experimental Collage /)",
+      "layerId": "ai_wf_node_1796303468138_13621_17",
+      "kind": "image",
+      "originalSize": {
+        "width": 340,
+        "height": 330,
+        "estimatedBytes": 50490
+      },
+      "sourceUrl": "https://images.pexels.com/photos/2148217/pexels-photo-2148217.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-experimental-collage-2.png"
+    },
+    {
+      "name": "img (Experimental Collage /)",
+      "layerId": "ai_wf_node_1796303468138_13621_16",
+      "kind": "image",
+      "originalSize": {
+        "width": 380,
+        "height": 290,
+        "estimatedBytes": 49590
+      },
+      "sourceUrl": "https://images.pexels.com/photos/7821729/pexels-photo-7821729.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-experimental-collage-3.png"
+    },
+    {
+      "name": "img (Asymmetric / Feature 0)",
+      "layerId": "ai_wf_node_1796303468138_13621_19",
+      "kind": "image",
+      "originalSize": {
+        "width": 662,
+        "height": 360,
+        "estimatedBytes": 107244
+      },
+      "sourceUrl": "https://images.pexels.com/photos/7821729/pexels-photo-7821729.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-asymmetric-feature-0.png"
+    },
+    {
+      "name": "img (Asymmetric / Feature 0)",
+      "layerId": "ai_wf_node_1796303468138_13621_20",
+      "kind": "image",
+      "originalSize": {
+        "width": 482,
+        "height": 290,
+        "estimatedBytes": 62901
+      },
+      "sourceUrl": "https://images.pexels.com/photos/29043650/pexels-photo-29043650.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-asymmetric-feature-0-2.png"
+    },
+    {
+      "name": "img (Campaign Diptych / Lef)",
+      "layerId": "ai_wf_node_1796303468138_13621_21",
+      "kind": "image",
+      "originalSize": {
+        "width": 720,
+        "height": 560,
+        "estimatedBytes": 181440
+      },
+      "sourceUrl": "https://images.pexels.com/photos/2148217/pexels-photo-2148217.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-campaign-diptych-lef.png"
+    },
+    {
+      "name": "img (Campaign Diptych / Rig)",
+      "layerId": "ai_wf_node_1796303468138_13621_22",
+      "kind": "image",
+      "originalSize": {
+        "width": 720,
+        "height": 560,
+        "estimatedBytes": 181440
+      },
+      "sourceUrl": "https://images.pexels.com/photos/13684402/pexels-photo-13684402.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-campaign-diptych-rig.png"
+    },
+    {
+      "name": "img (Lookbook / Plate 01 Ta)",
+      "layerId": "ai_wf_node_1796303468138_13621_23",
+      "kind": "image",
+      "originalSize": {
+        "width": 584,
+        "height": 502,
+        "estimatedBytes": 131926
+      },
+      "sourceUrl": "https://images.pexels.com/photos/7821729/pexels-photo-7821729.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-lookbook-plate-01-ta.png"
+    },
+    {
+      "name": "img (Lookbook / Plate 02 Ph)",
+      "layerId": "ai_wf_node_1796303468138_13621_24",
+      "kind": "image",
+      "originalSize": {
+        "width": 260,
+        "height": 254,
+        "estimatedBytes": 29718
+      },
+      "sourceUrl": "https://images.pexels.com/photos/29043650/pexels-photo-29043650.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-lookbook-plate-02-ph.png"
+    },
+    {
+      "name": "img (Lookbook / Plate 03 Ph)",
+      "layerId": "ai_wf_node_1796303468138_13621_25",
+      "kind": "image",
+      "originalSize": {
+        "width": 260,
+        "height": 254,
+        "estimatedBytes": 29718
+      },
+      "sourceUrl": "https://images.pexels.com/photos/2148217/pexels-photo-2148217.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "exportedPath": "assets/img-lookbook-plate-03-ph.png"
+    }
+  ]
+}

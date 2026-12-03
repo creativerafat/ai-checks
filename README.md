@@ -1,12 +1,12 @@
-# Frame: main — VANTA — SS26 Atelier — Exported from DesignKoro Studio
+# Frame: hypercut — Exported from DesignKoro Studio
 
-This repository contains both **standalone runnable HTML + CSS** and a **complete runnable React + CSS (Vite + TypeScript)** application generated from DesignKoro Studio.
+This repository contains a **production-ready responsive React + Vite + TypeScript** app (Desktop, Tablet, and Mobile) plus a **standalone HTML** preview (`standalone.html`).
 
-## Option 1: Open HTML + CSS Directly
-Open `index.html` (or any file in `frames/`) directly in your browser — all CSS styles and layout positioning are embedded and linked via `styles.css`.
-
-## Option 2: Run React + CSS App
+## Run Locally or Deploy to Vercel
 ```bash
 npm install
 npm run dev
 ```
+
+## Standalone HTML Preview
+Open `standalone.html` directly in any browser.
